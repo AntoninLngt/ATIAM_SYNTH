@@ -1,0 +1,11 @@
+# Le minimum pour faire sonner un VST depuis Python et comparer des sons.
+dawdreamer==0.8.3
+librosa==0.11.0
+matplotlib==3.9.1
+numpy==1.26.4
+pandas==2.3.3
+scikit-learn==1.7.2
+soundfile==0.13.1
+umap-learn==0.5.9.post2
+# pour exécuter les notebooks (VS Code ou Jupyter)
+ipykernel==7.1.0
