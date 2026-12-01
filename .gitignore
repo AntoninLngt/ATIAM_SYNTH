@@ -1,0 +1,18 @@
+# La base de sons produite par 03 : elle se régénère, elle ne se versionne pas.
+base/
+*.wav
+*.flac
+*.npy
+*.csv
+
+# Les plugins ne sont pas dans le dépôt : chacun installe le sien.
+*.vst3
+*.dll
+*.so
+*.component
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
